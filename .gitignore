@@ -1,0 +1,10 @@
+# 本地安装副本
+/.agents/skills/
+/.codex/skills/
+
+# 本地依赖和临时文件
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
