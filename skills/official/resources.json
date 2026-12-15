@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "source": "anthropics/knowledge-work-plugins",
+      "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+      "path": "engineering/CONNECTORS.md",
+      "sha256": "00f8a815f649a0e54bc738057f050259c2b6e08534f3c2171f657b70bed6a131",
+      "skills": [
+        "code-review"
+      ]
+    },
+    {
+      "source": "anthropics/knowledge-work-plugins",
+      "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+      "path": "design/CONNECTORS.md",
+      "sha256": "242e232bb37b2bd5778d2e88db7edb53a6100819a8f037d786a3e1a55b4d141f",
+      "skills": [
+        "design-critique",
+        "design-system"
+      ]
+    },
+    {
+      "source": "figma/mcp-server-guide",
+      "commit": "68e6bc05f47ab860cb320d422a264e9a119f7c81",
+      "path": "skills/figma-create-new-file/SKILL.md",
+      "sha256": "bb7bc48c487f0ad7e738c23d0685bad5ec0bbbca8f5b5bb6295dc0666cc9ddf1",
+      "skills": [
+        "figma-generate-diagram"
+      ]
+    }
+  ]
+}

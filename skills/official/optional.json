@@ -1,0 +1,10 @@
+{
+  "nestjs-production": {
+    "commit": "5e70f0b0b142d79a3da6004b0e6fd09fb8c260d9",
+    "computedHash": "434ae7d6f3545cca3a8f5d6579e789d6a0b9c8000d5e43439cf08306103c6db6",
+    "skillPath": "plugins/nestjs/skills/nestjs-production/SKILL.md",
+    "source": "nestjs/agent-skills",
+    "sourceType": "github",
+    "via": "."
+  }
+}

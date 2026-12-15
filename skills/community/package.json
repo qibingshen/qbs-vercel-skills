@@ -1,0 +1,14 @@
+{
+  "name": "qbs-community",
+  "private": true,
+  "skills": [
+    "nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max",
+    "alchaincyf/huashu-design@huashu-design",
+    "github/awesome-copilot@java-springboot",
+    "github/awesome-copilot@spring-boot-testing",
+    "affaan-m/ECC@springboot-patterns"
+  ],
+  "optionalSkills": [
+    "Jeffallan/claude-skills@spring-boot-engineer"
+  ]
+}

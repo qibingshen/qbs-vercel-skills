@@ -1,0 +1,29 @@
+{
+  "name": "qbs-vercel-skills",
+  "private": true,
+  "scripts": {
+    "doctor": "node scripts/inspect.mjs doctor",
+    "status": "node scripts/inspect.mjs status",
+    "plan": "node scripts/inspect.mjs plan",
+    "skills:doctor": "node scripts/inspect.mjs doctor",
+    "skills:status": "node scripts/inspect.mjs status",
+    "skills:plan": "node scripts/inspect.mjs plan",
+    "test": "node --test tests/catalog.test.mjs tests/install.test.mjs",
+    "skills:install": "node scripts/install-global.mjs",
+    "skills:common": "node scripts/install-global.mjs common",
+    "skills:database": "node scripts/install-global.mjs database",
+    "skills:devops": "node scripts/install-global.mjs devops",
+    "skills:java": "node scripts/install-global.mjs java",
+    "skills:nodejs": "node scripts/install-global.mjs nodejs",
+    "skills:nodejs:production": "node scripts/install-global.mjs nestjs-production",
+    "skills:python": "node scripts/install-global.mjs python",
+    "skills:frontend": "node scripts/install-global.mjs frontend",
+    "skills:nextjs": "node scripts/install-global.mjs nextjs",
+    "skills:ui": "node scripts/install-global.mjs ui",
+    "skills:community:ui": "node scripts/install-global.mjs community:ui",
+    "skills:community:springboot": "node scripts/install-global.mjs community:springboot",
+    "skills:community:springboot:engineer": "node scripts/install-global.mjs community:spring-boot-engineer",
+    "skills:ui:all": "node scripts/install-global.mjs ui community:ui",
+    "skills:local": "node scripts/install-local.mjs"
+  }
+}

@@ -1,6 +1,12 @@
 # 本地安装副本
 /.agents/skills/
+/.agents/.qbs-skills.json
+/.agents/.qbs-transaction/
+/.agents/.qbs-preparing-*/
+/.agents/.qbs-cleanup-*/
 /.codex/skills/
+/skills/official/.agents/skills/
+/skills/community/.agents/skills/
 
 # 本地依赖和临时文件
 node_modules/

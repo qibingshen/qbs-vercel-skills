@@ -1,0 +1,11 @@
+{
+  "ui": [
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "alchaincyf/huashu-design"
+  ],
+  "springboot": [
+    "github/awesome-copilot@java-springboot",
+    "github/awesome-copilot@spring-boot-testing",
+    "affaan-m/ECC@springboot-patterns"
+  ]
+}

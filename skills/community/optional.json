@@ -1,0 +1,10 @@
+{
+  "spring-boot-engineer": {
+    "commit": "06f89ecb6b66044e720cc2d8c082546ee1c1e038",
+    "computedHash": "011a08154445ca17edc2b82c9b6a87815f3db5a3c47479f41661accdcdef4483",
+    "skillPath": "plugin/skills/spring-boot-engineer/SKILL.md",
+    "source": "Jeffallan/claude-skills",
+    "sourceType": "github",
+    "via": "."
+  }
+}

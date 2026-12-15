@@ -1,0 +1,45 @@
+{
+  "figma-3d-transforms": [],
+  "figma-add-prototyping": [
+    "figma-use"
+  ],
+  "figma-code-connect": [],
+  "figma-design-to-code": [],
+  "figma-generate-design": [
+    "figma-code-connect",
+    "figma-generate-library",
+    "figma-use"
+  ],
+  "figma-generate-diagram": [
+    "figma-use",
+    "figma-use-figjam"
+  ],
+  "figma-generate-library": [
+    "figma-use"
+  ],
+  "figma-spec": [
+    "figma-use"
+  ],
+  "figma-use": [
+    "figma-3d-transforms",
+    "figma-generate-design",
+    "figma-generate-library",
+    "figma-use-motion",
+    "figma-use-slides"
+  ],
+  "figma-use-figjam": [
+    "figma-use"
+  ],
+  "figma-use-motion": [
+    "figma-use"
+  ],
+  "figma-use-slides": [
+    "figma-use"
+  ],
+  "next-performance": [
+    "next-bundle-optimizer"
+  ],
+  "video-interaction-mapper": [
+    "figma-use"
+  ]
+}

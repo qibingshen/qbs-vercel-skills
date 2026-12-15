@@ -1,0 +1,45 @@
+{
+  "skills": {
+    "huashu-design": {
+      "commit": "43dc901889c24750a5661fd8defdd98695c57155",
+      "computedHash": "10b942af61d0364189275f18ec9f37448b1002b8fb7dbf49a259efb41b2fd31b",
+      "skillPath": "SKILL.md",
+      "source": "alchaincyf/huashu-design",
+      "sourceType": "github",
+      "via": "."
+    },
+    "java-springboot": {
+      "commit": "10d8b11c62048818579ad4052e5b82b1e9af7f38",
+      "computedHash": "7a3a5343773c126e788966041eca919180e3347f01b66d5dea8dd9923cafd897",
+      "skillPath": "skills/java-springboot/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "via": "."
+    },
+    "spring-boot-testing": {
+      "commit": "10d8b11c62048818579ad4052e5b82b1e9af7f38",
+      "computedHash": "00b15f274b55e37a903c037e9919c359c703d26a7f474017febde24025079c23",
+      "skillPath": "skills/spring-boot-testing/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "via": "."
+    },
+    "springboot-patterns": {
+      "commit": "6ad93f9db65b2be04b0be52e661f8bb9d7564a10",
+      "computedHash": "127fd377709341153eef207148c51b23be20aed7626bd952aa6122988308d0a2",
+      "skillPath": "skills/springboot-patterns/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ui-ux-pro-max": {
+      "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+      "computedHash": "587e5d39a5acee5fa6405752bf4defa79c277e6a56b7e3febc64c700b8d606f1",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "via": "."
+    }
+  },
+  "version": 2
+}

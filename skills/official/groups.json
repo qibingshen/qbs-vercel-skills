@@ -1,0 +1,35 @@
+{
+  "common": [
+    "anthropics/knowledge-work-plugins@code-review",
+    "anthropics/knowledge-work-plugins@testing-strategy",
+    "cli/cli"
+  ],
+  "database": [
+    "redis/agent-skills"
+  ],
+  "devops": [
+    "docker/skills"
+  ],
+  "frontend": [
+    "reactjs/react.dev@react-expert"
+  ],
+  "nextjs": [
+    "vercel/next.js@next-dev-loop",
+    "vercel/next.js@next-performance",
+    "vercel/next.js@next-bundle-optimizer"
+  ],
+  "java": [],
+  "nodejs": [
+    "nestjs/agent-skills"
+  ],
+  "python": [
+    "fastapi/fastapi"
+  ],
+  "ui": [
+    "anthropics/skills",
+    "anthropics/knowledge-work-plugins@design-system",
+    "anthropics/knowledge-work-plugins@design-critique",
+    "anthropics/knowledge-work-plugins@user-research",
+    "figma/mcp-server-guide"
+  ]
+}
